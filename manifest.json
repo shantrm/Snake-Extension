@@ -1,0 +1,20 @@
+{
+    "manifest_version": 3,
+    "name": "Snake!",
+    "version": "1.0.0",
+    "description": "Play the classic Snake game in your browser",
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": {
+            "16": "SnakeIcon.png",
+            "48": "SnakeIcon.png",
+            "128": "SnakeIcon.png"
+        }
+    },
+    "icons": {
+        "16": "SnakeIcon.png",
+        "48": "SnakeIcon.png",
+        "128": "SnakeIcon.png"
+    },
+    "permissions": []
+}

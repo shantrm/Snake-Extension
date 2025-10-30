@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 612px;
+    height: 484px;
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    overflow: hidden;
+}
+
+#gameContainer {
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+
+canvas {
+    border: 2px solid white;
+    display: block;
+    margin: 0 auto;
+    cursor: pointer;
+}
